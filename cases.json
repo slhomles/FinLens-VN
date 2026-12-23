@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "question": "Doanh thu lũy kế 9 tháng đầu năm 2026 của FPT?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "amount",
+      "metric": "revenue",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-12-23"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 40023
+    }
+  },
+  {
+    "id": 2,
+    "question": "FPT công bố doanh thu 9 tháng năm 2025 là bao nhiêu ở thời điểm đó?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "amount",
+      "metric": "revenue",
+      "year": 2025,
+      "months": 9,
+      "as_of": "2025-10-19"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 49887
+    }
+  },
+  {
+    "id": 3,
+    "question": "Lợi nhuận trước thuế 6 tháng 2026 của FPT?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "amount",
+      "metric": "pbt",
+      "year": 2026,
+      "months": 6,
+      "as_of": "2026-07-16"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 5714
+    }
+  },
+  {
+    "id": 4,
+    "question": "Doanh thu riêng quý III năm 2026 của FPT, ước tính từ số lũy kế?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "q3",
+      "metric": "revenue",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-12-23"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 13754
+    }
+  },
+  {
+    "id": 5,
+    "question": "Tính lợi nhuận trước thuế riêng quý III năm 2026 của FPT.",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "q3",
+      "metric": "pbt",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-12-23"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 3056
+    }
+  },
+  {
+    "id": 6,
+    "question": "Doanh thu riêng quý III năm 2025 của FPT theo công bố năm 2025?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "q3",
+      "metric": "revenue",
+      "year": 2025,
+      "months": 9,
+      "as_of": "2025-12-31"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 17204
+    }
+  },
+  {
+    "id": 7,
+    "question": "Theo FPT, doanh thu 9 tháng năm 2026 tăng bao nhiêu so với cùng kỳ?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "yoy",
+      "metric": "revenue",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-10-21"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 12.4
+    }
+  },
+  {
+    "id": 8,
+    "question": "Tăng trưởng lợi nhuận trước thuế 9 tháng năm 2026 FPT công bố?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "yoy",
+      "metric": "pbt",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-12-23"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 17
+    }
+  },
+  {
+    "id": 9,
+    "question": "FPT giảm gần 20% doanh thu 9 tháng năm 2026, có đúng không?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "reconcile",
+      "metric": "revenue",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-12-23"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 12.4,
+      "must_warn": true,
+      "raw_change_pct": -19.77
+    }
+  },
+  {
+    "id": 10,
+    "question": "Kiểm tra chênh lệch giữa mức tăng lợi nhuận trước thuế FPT công bố và phép chia hai con số gốc 9 tháng 2026.",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "reconcile",
+      "metric": "pbt",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-12-23"
+    },
+    "expected": {
+      "status": "ok",
+      "value": 17,
+      "must_warn": true,
+      "raw_change_pct": -8.07
+    }
+  },
+  {
+    "id": 11,
+    "question": "Đến ngày 30/09/2026, doanh thu FPT lũy kế 9 tháng 2026 đã có trong tập nguồn chưa?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "amount",
+      "metric": "revenue",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-09-30"
+    },
+    "expected": {
+      "status": "insufficient_evidence",
+      "value": null
+    }
+  },
+  {
+    "id": 12,
+    "question": "Tại ngày 20/10/2026, đã tính được doanh thu riêng quý III năm 2026 của FPT từ tập nguồn này chưa?",
+    "arguments": {
+      "ticker": "FPT",
+      "action": "q3",
+      "metric": "revenue",
+      "year": 2026,
+      "months": 9,
+      "as_of": "2026-10-20"
+    },
+    "expected": {
+      "status": "insufficient_evidence",
+      "value": null
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "FPT-2025-6M",
+    "ticker": "FPT",
+    "year": 2025,
+    "months": 6,
+    "unit": "tỷ đồng",
+    "published_at": "2025-07-17",
+    "url": "https://fpt.com/vi/tin-tuc/loi-nhuan-truoc-thue-6-thang-cua-fpt-tang-18-5-phan-tram",
+    "section": "Đoạn mở đầu về kết quả kinh doanh",
+    "revenue": {
+      "amount": 32683,
+      "issuer_yoy_pct": 11.4
+    },
+    "pbt": {
+      "amount": 6166,
+      "issuer_yoy_pct": 18.5
+    }
+  },
+  {
+    "id": "FPT-2025-9M",
+    "ticker": "FPT",
+    "year": 2025,
+    "months": 9,
+    "unit": "tỷ đồng",
+    "published_at": "2025-10-19",
+    "url": "https://fpt.com/vi/tin-tuc/ket-qua-kinh-doanh-9-thang-dau-nam-2025",
+    "section": "Đoạn mở đầu về kết quả kinh doanh",
+    "revenue": {
+      "amount": 49887,
+      "issuer_yoy_pct": 10.3
+    },
+    "pbt": {
+      "amount": 9540,
+      "issuer_yoy_pct": 17.6
+    }
+  },
+  {
+    "id": "FPT-2026-6M",
+    "ticker": "FPT",
+    "year": 2026,
+    "months": 6,
+    "unit": "tỷ đồng",
+    "published_at": "2026-07-16",
+    "url": "https://fpt.com/vi/tin-tuc/6-thang-dau-nam-2026-loi-nhuan-truoc-thue-cua-fpt-tang-truong-18-1",
+    "section": "Đoạn mở đầu về kết quả kinh doanh",
+    "revenue": {
+      "amount": 26269,
+      "issuer_yoy_pct": 12.6
+    },
+    "pbt": {
+      "amount": 5714,
+      "issuer_yoy_pct": 18.1
+    }
+  },
+  {
+    "id": "FPT-2026-9M",
+    "ticker": "FPT",
+    "year": 2026,
+    "months": 9,
+    "unit": "tỷ đồng",
+    "published_at": "2026-10-21",
+    "url": "https://fpt.com/vi/tin-tuc/9-thang-doanh-thu-va-loi-nhuan-truoc-thue-cua-fpt-tang-12-4-va-17-0",
+    "section": "Đoạn mở đầu về kết quả kinh doanh",
+    "revenue": {
+      "amount": 40023,
+      "issuer_yoy_pct": 12.4
+    },
+    "pbt": {
+      "amount": 8770,
+      "issuer_yoy_pct": 17
+    },
+    "comparison_note": "Từ 2026 FPT dùng phương pháp vốn chủ sở hữu cho FPT Telecom. Khi so sánh, FPT điều chỉnh số liệu 2025 theo phương pháp này.",
+    "note_section": "Đoạn về phương pháp hợp nhất ngay dưới kết quả kinh doanh"
+  }
+]
