@@ -1,0 +1,2 @@
+# Purpose: example dbt profile pointing at the local DuckDB file.
+# Copy it to ~/.dbt/profiles.yml (or dbt/profiles.yml, which is git-ignored) and adjust the path.

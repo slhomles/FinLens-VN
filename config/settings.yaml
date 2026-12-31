@@ -1,0 +1,7 @@
+# Purpose: non-secret settings shared by all modules (safe to commit).
+# Expected contents:
+# - data directory layout (bronze / silver / gold, relative to FINLENS_DATA_DIR)
+# - timezone: Asia/Ho_Chi_Minh for trade dates and schedules
+# - market close time, and the hour after which today's prices must exist
+# - backfill start date and per-run limits
+# - digest schedule (Monday morning) and message size limits

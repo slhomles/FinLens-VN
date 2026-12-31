@@ -1,0 +1,2 @@
+-- Purpose: current P/E (non-financial companies) or P/B with ROE (banks, securities companies) per ticker,
+-- labelled unverified until the T3-T5 extraction replaces the manual inputs.

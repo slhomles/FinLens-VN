@@ -1,0 +1,5 @@
+# Purpose: checks that run automatically before every commit.
+# Hooks to configure in T1, week 1:
+# - gitleaks: block commits that contain secrets (API keys, tokens).
+# - ruff: lint and format Python code.
+# - basic hygiene: trailing whitespace, end of file, large files, YAML syntax.

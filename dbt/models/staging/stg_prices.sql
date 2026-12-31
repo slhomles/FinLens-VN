@@ -1,0 +1,1 @@
+-- Purpose: typed staging view over silver prices_daily (one row per ticker and trade_date).

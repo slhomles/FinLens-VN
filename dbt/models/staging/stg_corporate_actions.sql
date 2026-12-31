@@ -1,0 +1,1 @@
+-- Purpose: staging view over silver corporate_actions joined with adjustment_factors.

@@ -1,0 +1,4 @@
+# Purpose: template for watchlist.yaml - the tickers FinLens tracks.
+# One entry per ticker: ticker, statement template family (non-financial | bank | securities),
+# start date, status (active | stopped).
+# Stop tracking a ticker by changing its status; never delete the entry.

@@ -1,0 +1,2 @@
+-- Purpose: per ticker and week, the last close, the weekly change and the distance to your valuation range;
+-- the main table behind the weekly digest.

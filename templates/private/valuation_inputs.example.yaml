@@ -1,0 +1,3 @@
+# Purpose: template for manual valuation inputs used before verified statements exist (T1-T5).
+# One entry per ticker, metric and period: metric (EPS, book value per share, ROE), value, unit,
+# period end, publication date of the source, source link. Every value is treated as unverified.

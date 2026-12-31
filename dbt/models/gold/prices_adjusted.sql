@@ -1,0 +1,1 @@
+-- Purpose: adjusted close per ticker and trade_date (raw close times the cumulative adjustment factor); raw prices stay untouched.

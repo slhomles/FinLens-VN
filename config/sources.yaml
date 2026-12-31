@@ -1,0 +1,5 @@
+# Purpose: registry of data sources - which adapter serves which dataset.
+# Expected contents:
+# - datasets: daily prices, index levels, market-wide trading value, securities list
+# - for each dataset: adapter name, rate limit, earliest date available, licence note
+# - fallback adapter (manual CSV import) for days when the API is unavailable

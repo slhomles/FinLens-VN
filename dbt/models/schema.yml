@@ -1,0 +1,2 @@
+# Purpose: documentation and tests for the dbt models - unique keys, not-null columns
+# and accepted values (for example: the valuation metric is either P/E or P/B).

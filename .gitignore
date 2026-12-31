@@ -1,0 +1,36 @@
+# Purpose: keep data, secrets and private notes out of this PUBLIC repository.
+# Pre-filled on purpose: FinLens downloads licensed market data and uses API keys,
+# so these patterns must be in place before the first data file is written.
+
+# Local data lake (bronze / silver / gold) and DuckDB files
+/data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Checkout of the private repository (watchlist, theses, decision journal, manual inputs).
+# Anchored to the root so templates/private/ stays tracked.
+/private/
+
+# dbt build artefacts and local profile
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/profiles.yml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Logs
+logs/
+*.log

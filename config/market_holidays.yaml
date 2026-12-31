@@ -1,0 +1,3 @@
+# Purpose: non-trading days of the Vietnamese stock market, read by the trading calendar.
+# Fill from the official HOSE announcement for each year (Tet, 30/4 - 1/5, National Day...).
+# Weekends are handled in code and do not need to be listed here.

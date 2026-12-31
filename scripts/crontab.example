@@ -1,0 +1,8 @@
+# Purpose: example schedule for running FinLens on your machine with cron.
+# Entries to add (Monday to Friday; each command exits quietly on market holidays using the trading calendar):
+# - 16:00: ingest prices, index and market value
+# - 16:30: dbt build
+# - 18:00: quality checks - one alert if today's data is still missing or broken
+# - Monday 07:00: build and send the weekly digest
+# Times are Vietnam time (Asia/Ho_Chi_Minh). If the machine runs in another timezone,
+# convert them, or use CRON_TZ where your cron supports it.

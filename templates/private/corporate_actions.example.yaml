@@ -1,0 +1,3 @@
+# Purpose: template for manually entered corporate actions (used until disclosures are parsed automatically).
+# One entry per event: ticker, event type (cash dividend, stock dividend, bonus shares, rights issue, ESOP),
+# ratio or amount, ex-date, record date, payment date, link to the official disclosure, entry date.

@@ -1,0 +1,1 @@
+-- Purpose: staging view over silver market_daily (index level and market-wide trading value per session).

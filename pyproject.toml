@@ -1,0 +1,7 @@
+# Purpose: project metadata, Python version (3.13), dependencies and tool settings.
+# To fill in T1, week 1:
+# - [project]: name, version, requires-python, runtime dependencies for T1
+#   (DuckDB, PyArrow or Polars, Pydantic, PyYAML, an HTTP client).
+# - [project.optional-dependencies] dev: pytest, ruff, pre-commit, dbt-duckdb.
+# - [project.scripts]: the `finlens` command, pointing to src/finlens/cli.py.
+# - [tool.pytest.ini_options]: test paths and the src/ layout.

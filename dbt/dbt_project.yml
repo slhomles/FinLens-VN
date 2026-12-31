@@ -1,0 +1,3 @@
+# Purpose: dbt project (dbt-duckdb) that turns silver Parquet tables into the gold
+# models the digest reads. The same models move to dbt-athena in T6.
+# To fill in T1, week 3: project name, profile, model paths, materialisations.
